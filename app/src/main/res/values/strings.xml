@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Compose Article</string>
+    <string name="article_title">Jetpack Compose</string>
+    <string name="article_paragraph1">Jetpack Compose – это современный декларативный UI-фреймворк для разработки интерфейсов на Android. Он создан Google и является официальной альтернативой xml-разметке.</string>
+    <string name="article_paragraph2">Compose упрощает и ускоряет разработку пользовательских интерфейсов на Android благодаря сокращению объема кода по сравнению с XML-разметкой. В Compose пользовательский интерфейс создается из набора функций, называемых composable-функциями, которые принимают данные и декларативно описывают элементы UI.</string>
+</resources>
